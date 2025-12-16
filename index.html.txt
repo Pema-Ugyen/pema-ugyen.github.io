@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pema Ugyen | Surveying & Geoinformatics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #0b3d91;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 1rem;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background-color: #fff;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #0b3d91;
+      margin-top: 0;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a {
+      color: #0b3d91;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .contact-info p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pema Ugyen (Pelsup)</h1>
+    <p>Surveying & Geoinformatics Professional | GIS, Drone Surveying, 3D Cadastral Modeling</p>
+  </header>
+
+  <section>
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p>📞 Phone: (+975) 77272421</p>
+      <p>✉ Email: <a href="mailto:pugyen456@gmail.com">pugyen456@gmail.com</a></p>
+      <p>💬 WhatsApp: +97577272421</p>
+      <p>🔗 LinkedIn: <a href="https://linkedin.com/in/pema-ugyen-678911290">linkedin.com/in/pema-ugyen-678911290</a></p>
+      <p>📍 Work: Thimphu, Bhutan</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p>Surveying & Geoinformatics professional with expertise in GIS, drone surveying, and geospatial analysis. Skilled in delivering precise and efficient solutions for hydropower, solar, and urban development projects. Experienced in 3D cadastral modeling, UAV operations, and spatial data analysis to improve decision-making and project planning.</p>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+    <ul>
+      <li>
+        <strong>Druk Green Power Corporation – Thimphu, Bhutan</strong><br>
+        <em>Survey Engineer | 01/08/2023 – Present</em>
+        <ul>
+          <li>Conducted surveying and GIS analysis for DPRs and feasibility studies for hydropower and solar projects.</li>
+          <li>Captured and processed drone imagery to create detailed maps and 3D models.</li>
+          <li>Performed topographical survey, GIS analysis, and prefeasibility mapping.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>National Land Commission Secretariat – Thimphu, Bhutan</strong><br>
+        <em>Internship | 05/12/2022 – 14/01/2023</em>
+        <ul>
+          <li>Operated UAVs for topographical and cadastral surveys.</li>
+          <li>Assisted in map production and field data collection.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Thimphu Thromde – Thimphu, Bhutan</strong><br>
+        <em>Internship | 22/12/2021 – 22/01/2022</em>
+        <ul>
+          <li>Conducted topographic and cadastral surveys supporting urban planning.</li>
+        </ul>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <ul>
+      <li>
+        <strong>Bachelor of Engineering in Surveying & Geoinformatics</strong><br>
+        Jigme Namgyel Engineering College, Bhutan | 2019–2023 | Final Grade: 82.9% (Outstanding)<br>
+        Thesis: <a href="https://doi.org/10.54417/jaetm.v4i1.134">3D Cadastral Strata Building Information Model – Prototype</a>
+      </li>
+      <li>
+        <strong>Bhutan Higher Secondary Education (Class XII)</strong><br>
+        Gelephu Higher Secondary School, Bhutan | 2018 | Grade: A
+      </li>
+      <li>
+        <strong>Bhutan Certificate of Secondary Education (Class X)</strong><br>
+        Mongar Higher Secondary School, Bhutan | 2016 | Grade: A
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>GIS & Remote Sensing: ArcGIS Pro, ArcGIS, QGIS, AgiSoft Metashape, ERDAS Imagine</li>
+      <li>Survey & Design: Civil 3D, AutoCAD, LisCAD, Adobe Photoshop/Illustrator, Sketchup</li>
+      <li>Survey Instruments: DJI Drone, GNSS RTK, Total Station, Theodolite, Garmin GPS</li>
+      <li>Programming & ICT: Python, MySQL, Microsoft Office</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <ul>
+      <li>His Majesty’s Certificate for Academic Excellence (2020-2021, 2022-2023)</li>
+      <li>Topper, B.E. Surveying & Geoinformatics, JNEC (2023)</li>
+      <li>Startup Bootcamp 2023 – MoICE</li>
+      <li>Drone Pilot Certification – UK Civil Aviation (Valid 5 years)</li>
+      <li>ArcGIS Pro: Essential Workflows – Esri India</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <ul>
+      <li>Sharchop/Tshangla – Native</li>
+      <li>Dzongkha – C2 Listening & Speaking, C1 Reading, B2 Writing</li>
+      <li>English – C2 Listening, C1 Reading/Writing/Speaking</li>
+      <li>Lhotsham – B2 Listening, A2 Speaking</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Hobbies & Interests</h2>
+    <ul>
+      <li>Badminton – Winter Coaching Camp participant</li>
+      <li>Football – Under-14 Dzongkhag Competition Winner</li>
+    </ul>
+  </section>
+
+  <footer style="text-align:center; padding:20px; color:#777;">
+    <p>Thimphu, Bhutan | © 2025 Pema Ugyen</p>
+  </footer>
+
+</body>
+</html>
